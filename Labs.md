@@ -20,3 +20,13 @@ specific device.
 **Lab 2-2 - Observing LAN Activity**
 
      In this lab, we observed network traffic using Wireshark. After running a ping command I was able to filter for IMCP traffic and record what happened. 
+
+
+**Lab 3-1 - ARP Observation**
+
+     To dump your arp cache in linux use the command ip -s -s neigh flush. To dump the arp cache in windows use the command arp -a.
+
+
+**LAB 3-2 - Exploring Broadcast Domains**
+
+     This lab was very similar to lab 2-2. I used Wireshark to observe network activity when pinging the Google DNS server.
