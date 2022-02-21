@@ -20,7 +20,7 @@ To access the command line terminal on a PC select the pc and click on the deskt
 
 **Lab 2-2 - Observing LAN Activity**
 
-     In this lab, we observed network traffic using Wireshark. After running a ping command I was able to filter for IMCP traffic and record what happened. 
+In this lab, we observed network traffic using Wireshark. After running a ping command I was able to filter for IMCP traffic and record what happened. 
 
 
 **Lab 3-1 - ARP Observation**
@@ -51,6 +51,8 @@ In this lab, we observed arp tables and traffic on a local area network.
 
 **Lab 4-3 Simple 2-Network Packet Tracer Lab**
 
+I used simulation mode to show each step of the process when I connected to a server on a different network. 
+To save the configuration on a router you need to ensure that after you input the addresses you turn that port on so traffic can flow.
 
 
 
