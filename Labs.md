@@ -109,4 +109,12 @@ network(enter network 2 here)
 In this lab we had to enable RIP in a network we had to assign adresses to. The same commands were used as in Lab 10-1 but with the new network addresses.
 
 
+**Lab 11-1 VLANs in Packet Tracer**
+
+In this lab we created VLANs on a netwrok packet tracer. To start the VLANs were created on each switch where the name and number had to be specified. Then Specif ports had to be assigned to the different VLANs. The systems on these VLANs must be connected to the corresponding port. The nubmers of the VLANs had to be listed as access ports on the swicth through the config GUI. The GigibitEthernet ports on the switches had to be changed to trunk mode and the new VLANs had to be enabled. Once everything was set up properly the systems on a VLAN were able to ping each other. 
+
+
+**Lab 11-2**
+
+In this lab we used the same packet tracer file as Lab 11-1 and enabled the router to allow communication between VLANs. 
 
