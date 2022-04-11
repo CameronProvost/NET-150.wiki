@@ -55,4 +55,58 @@ I used simulation mode to show each step of the process when I connected to a se
 To save the configuration on a router you need to ensure that after you input the addresses you turn that port on so traffic can flow.
 
 
+**Lab 5-1 Simple Routing Packet Tracer**
+
+In this lab we were given a preconfigured network in packet tracer. The lab asked us to record the address of all systems in a table. Simulation mode was then used to moniter a packet moving across the network. 
+
+
+**Lab 6-1 Subnetting Charts**
+
+This was a quiz lab in which we had to assign proper address given cetain subnetting configurations.
+
+
+**Lab 6-2 Simple Subnetting Packet Tracer**
+
+In this lab we implemented a subnetting scheme into packet tracer and tested connectivity. The scheme was very similar to the one we configured in Lab 6-1.
+
+
+**Lab 7-1 Simple Subnet Design**
+
+This lab was similar to Lab 6-1 where we had to configure a subnetting table given a network address.
+
+
+**Lab 7-2 Simple Subnet Design Packet Tracer**
+
+In this lab we used the subnetting table from the prvious lab and implimented it into packet tracer and ensured everything was connected and working properly.  
+
+
+**Lab 8-1 Tracing Routes**
+
+This was a quiz lab in which we had to examine tracroute commands connecting to different servers. The servers were each in a different part of the world and we were asked to look at the differences between each location.
+
+
+**Lab 9-1 Packet Tracer Static Routing**
+
+In this lab we used packet tracer to configure static routing between networks. The command R1(config)#ip route Network address 2 SubnetMask Network address 1 was the primary command used to enable connectivity. This command is used to tell the routers where the next op is which connects the network. 
+
+**Lab 9-2 Packet Tracer Static Routing 2**
+
+This lab was similar to the last one however we had to create our own network and assign adresses. We also had to configure static routing for edge routers. The command used in Lab 9-1 was used in the lab as well for configuration. 
+
+**Lab 10-1 RIP Lab**
+
+This lab was very similar to Lab 9-1 however RIP was used to configure routes. To do this commands are needed within the terminal of the routers.(See below)
+
+router rip
+version 2 
+(Then enter the address for all connected networks)
+network(enter network here)
+network(enter network 2 here)
+
+
+**Lab 10-2 RIP Roouting Packet Tracer 2**
+
+In this lab we had to enable RIP in a network we had to assign adresses to. The same commands were used as in Lab 10-1 but with the new network addresses.
+
+
 
