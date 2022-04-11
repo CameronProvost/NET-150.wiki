@@ -89,6 +89,8 @@ This was a quiz lab in which we had to examine tracroute commands connecting to 
 
 In this lab we used packet tracer to configure static routing between networks. The command R1(config)#ip route Network address 2 SubnetMask Network address 1 was the primary command used to enable connectivity. This command is used to tell the routers where the next op is which connects the network. 
 
+With the staic routing commands I had difficultly at first specifying the correct networks. When I did make a mistake I switch the router off to revert back to the orignial configuration state and tried again. 
+
 **Lab 9-2 Packet Tracer Static Routing 2**
 
 This lab was similar to the last one however we had to create our own network and assign adresses. We also had to configure static routing for edge routers. The command used in Lab 9-1 was used in the lab as well for configuration. 
@@ -103,6 +105,7 @@ version 2
 network(enter network here)
 network(enter network 2 here)
 
+With Rip routing I didn't have any issuse with the commands. 
 
 **Lab 10-2 RIP Roouting Packet Tracer 2**
 
@@ -113,6 +116,7 @@ In this lab we had to enable RIP in a network we had to assign adresses to. The 
 
 In this lab we created VLANs on a netwrok packet tracer. To start the VLANs were created on each switch where the name and number had to be specified. Then Specif ports had to be assigned to the different VLANs. The systems on these VLANs must be connected to the corresponding port. The nubmers of the VLANs had to be listed as access ports on the swicth through the config GUI. The GigibitEthernet ports on the switches had to be changed to trunk mode and the new VLANs had to be enabled. Once everything was set up properly the systems on a VLAN were able to ping each other. 
 
+I didn't have any trouble shooting issuses in this lab.
 
 **Lab 11-2**
 
